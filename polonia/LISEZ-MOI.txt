@@ -1,0 +1,28 @@
+RESTAURANT POLONIA : carte numérique (prototype La Carte Invisible)
+
+OUVRIR
+  Double-cliquer sur index.html (garder les dossiers css, js et images à côté).
+
+METTRE EN LIGNE
+  Copier tout le dossier tel quel sur l'hébergement (par exemple GitHub Pages).
+
+CHANGER UN PRIX
+  Ouvrir js/donnees.js, chercher le nom polonais du plat.
+  Le prix est en centimes : 1650 veut dire 16,50 €.
+  null = "Prix sur place"      "?" = "À confirmer"
+  Le total de l'addition suit automatiquement.
+
+AJOUTER UNE VRAIE PHOTO
+  1. Mettre la photo dans le dossier images (ex. images/bigos.jpg).
+  2. Dans js/donnees.js, à la fin de la ligne du plat, ajouter { photo: "images/bigos.jpg" }
+     (ou photo: "images/bigos.jpg" dans les accolades déjà présentes).
+  La photo remplace le dessin.
+
+LES FICHIERS
+  index.html           la page
+  css/style.css        les couleurs et la mise en page
+  css/polices.css      les polices (Lora et Source Sans 3, licence SIL OFL)
+  js/donnees.js        la carte : plats, prix, descriptions
+  js/textes.js         les textes des boutons en 4 langues
+  js/illustrations.js  les dessins des plats
+  js/app.js            le fonctionnement (addition, recherche, langues, mode sombre)
